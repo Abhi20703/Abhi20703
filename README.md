@@ -1,6 +1,6 @@
 # Abhishek Swami
 
-**Backend & Distributed Systems Developer | Go · Java · Python**
+**Software Developer | Backend, Distributed Systems & AI/ML**
 M.Sc. Computer Science · Pune, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat)](https://www.linkedin.com/in/abhishek-swami-573910357/)
