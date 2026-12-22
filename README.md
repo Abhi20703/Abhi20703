@@ -1,25 +1,75 @@
-# 💫 About Me:
-Aspiring Data Analyst  with a strong foundation in Python, SQL, and Power BI. I build end-to-end data analytics projects focused on data cleaning, exploratory analysis, dashboard development, and delivering actionable business insights.<br><br>I enjoy working with real-world datasets, transforming raw data into meaningful insights, and continuously improving my analytical and technical skills.
+# Abhishek Swami
 
+**Backend & Distributed Systems Developer | Go · Java · Python**
+M.Sc. Computer Science · Pune, India
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat)](https://www.linkedin.com/in/abhishek-swami-573910357/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:abhishek.swami027@gmail.com)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+## About Me
 
-## 🎯 What I'm Currently Learning
-- Advanced SQL optimization  
-- Power BI dashboard design best practices  
-- Statistical modeling and analytics  
-- Data storytelling and business communication
-- Machine Learning 
+I build scalable, fault-tolerant systems and test how they behave when things go wrong. My work includes a Raft-replicated key-value store, an event-driven video streaming platform, and a load balancer written from scratch. I also have a background in data analysis and machine learning.
+
+## Featured Projects
+
+### [Raft Replicated Key-Value Store](https://github.com/Abhi20703/raft-kv-go)
+A strongly consistent, replicated key-value store in Go with exactly-once client semantics, following Eli Bendersky's Raft series.
+- Linearizability checked with Porcupine under random crashes, restarts and network partitions
+- 20 consecutive fault-injection runs passed under the Go race detector
+
+`Go` `Raft` `Distributed Systems`
+
+### [StreamBox: Video Streaming Platform](https://github.com/Abhi20703/Video-Streaming-Platform)
+An event-driven platform of four Spring Boot microservices connected through Apache Kafka.
+- Automated FFmpeg transcoding to four HLS renditions (360p to 1080p) with adaptive bitrate playback
+- Private S3 storage, signed URLs and Redis-cached playlist metadata
+
+`Java` `Spring Boot` `Kafka` `MySQL` `Redis` `AWS S3` `Docker`
+
+### [Go Load Balancer](https://github.com/Abhi20703/go-load-balancer)
+A pluggable HTTP load balancer built using only the Go standard library.
+- Five balancing strategies, including consistent hashing, with health checks and circuit breakers
+- With one slow (300 ms) backend, least-connections reached about 15x the throughput of round-robin
+
+`Go` `Concurrency` `Networking`
+
+### [Secure Service Platform](https://github.com/Abhi20703/secure-service-platform)
+An OAuth 2.0 / OpenID Connect platform using Keycloak, Spring Boot and React.
+- JWT validation, role-based access control and mutual TLS between services
+- 401/403 behavior verified by 14 security tests in GitHub Actions CI
+
+`Java 21` `Spring Security` `Keycloak` `React`
+
+## Tech Stack
+
+| Area | Technologies |
+|---|---|
+| Languages | Go, Java, Python, SQL |
+| Backend | Spring Boot, REST APIs, Microservices, FastAPI, React |
+| Data & Messaging | MySQL, Redis, Apache Kafka, AWS S3 |
+| Analytics & ML | Power BI, Exploratory Data Analysis, Feature Selection, Random Forest |
+| Security | OAuth 2.0, OpenID Connect, JWT, PKCE, RBAC, mTLS, Keycloak |
+| Tools | Git, Docker, Docker Compose, GitHub Actions, Maven, JUnit 5 |
+
+## Experience
+
+**AML Intern, Infosys Springboard** (Remote, Aug 2026 – Oct 2026)
+- Built a Random Forest malware detection model on EMBER 2018 (93.5% binary accuracy)
+- Developed a two-stage detection and family classification pipeline (94.25% family accuracy)
+- Integrated the models with a FastAPI service as part of an agile team
+
+## Certifications
+
+- Oracle Cloud Infrastructure Certified Foundations Associate
+- Oracle Cloud Infrastructure Certified AI Foundations Associate
+- AWS AI Programmer
+- AWS AI Practitioner Challenge (Udacity Nanodegree)
+- AWS SimuLearn: Cloud Practitioner
+
+## Currently Learning
+
+Advanced SQL optimization · Statistical modeling · Machine learning
 
 ---
 
-## 📫 Connect With Me
-- **LinkedIn:** https://www.linkedin.com/in/abhishek-swami-573910357/
-- **Email:** abhishek.swami027@gmail.com  
-
----
-
-⭐ Feel free to explore my repositories and projects!
-
+Open to software engineering opportunities. Feel free to explore my repositories or get in touch.
